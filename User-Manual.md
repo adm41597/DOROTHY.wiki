@@ -1,16 +1,16 @@
 ## Getting Started
-* Clone from 
+* Clone from https://github.com/adm41597/DOROTHY
 * Install your dependencies from within PyCharm
-* Start your virtual enviornment (in the DOROTHY directory run $ source venv/bin/activate)
-* $ python manage.py makemigrations
-* $ python manage.py migrate
-* Create a new user for testing with
-  * $ python manage.py createsuperuser
+* Start your virtual environment (not active yet) (in the DOROTHY directory run $ source venv/bin/activate)
+* `$ python manage.py makemigrations`
+* `$ python manage.py migrate`
+* Create a new user for testing with (not yet necessary)
+  * `$ python manage.py createsuperuser`
   * Follow the terminal prompts from here
 
 You should be ready to get started after this. You can run the server on default localhost:8000 through the terminal command:
 
-* $ python manage.py runserver
+* `$ python manage.py runserver`
 
 [For further info on migrations, check the Django Docs](https://docs.djangoproject.com/en/2.1/topics/migrations/)
 
